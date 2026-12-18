@@ -1,25 +1,28 @@
 {
-  "name": "cadcraft",
-  "uuid": "14b9c33b-ba25-4ba4-bc63-cc97dbfba566",
-  "version": "0.22.1",
+  "author": "funxdata",
   "description": "CADCraft: computer-aided design and drafting — an open-source, clean-room AutoCAD-style app in pure Rust",
+  "exports": {},
   "keywords": [
     "design_soft",
     "cadcraft"
   ],
-  "author": "funxdata",
-  "type": "design_soft",
   "license": "MIT OR Apache-2.0",
-  "exports": {},
+  "name": "cadcraft",
   "platform-exports": {
-    "windows": {
-      "./target/release/cadcraft.exe": "cadcraft.exe"
-    },
     "linux": {
       "./target/release/cadcraft": "cadcraft.bin"
     },
     "macos": {
       "./target/release/cadcraft": "cadcraft.app"
+    },
+    "windows": {
+      "./target/release/cadcraft.exe": {
+        "file": "cadcraft.exe",
+        "sha256": "dc35c26f5ef7675edf4124cb079467bae982ea24f13db201682afdcd4764826e"
+      }
     }
-  }
+  },
+  "type": "design_soft",
+  "uuid": "14b9c33b-ba25-4ba4-bc63-cc97dbfba566",
+  "version": "0.22.1"
 }
