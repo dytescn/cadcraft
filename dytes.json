@@ -18,7 +18,7 @@
     "windows": {
       "./target/release/cadcraft.exe": {
         "file": "cadcraft.exe",
-        "sha256": "dc35c26f5ef7675edf4124cb079467bae982ea24f13db201682afdcd4764826e"
+        "sha256": "25a97ec262829ba96a225e8f82b4edd43b6a4a6767aca5bb4a5c8ca57926145b"
       }
     }
   },
